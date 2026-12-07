@@ -1,0 +1,9 @@
+{
+  "name": "Font Swap 字型標記替換",
+  "id": "yuu-font-swap-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}
